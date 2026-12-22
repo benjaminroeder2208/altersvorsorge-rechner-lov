@@ -32,6 +32,7 @@ export type Database = {
           total_capital: number
           user_id: string | null
         }
+        ComputedFields: never
         Insert: {
           birth_year: number
           capital_gains: number
@@ -79,6 +80,7 @@ export type Database = {
           topics: string[]
           url_path: string
         }
+        ComputedFields: never
         Insert: {
           active?: boolean
           created_at?: string
@@ -112,6 +114,7 @@ export type Database = {
           status: string
           template_name: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           error_message?: string | null
@@ -144,6 +147,7 @@ export type Database = {
           transactional_email_ttl_minutes: number
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           auth_email_ttl_minutes?: number
           batch_size?: number
@@ -172,6 +176,7 @@ export type Database = {
           token: string
           used_at: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           email: string
@@ -199,6 +204,7 @@ export type Database = {
           sent_at: string | null
           status: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           edition_id: string
@@ -245,6 +251,7 @@ export type Database = {
           success_count: number
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           created_by?: string | null
@@ -290,6 +297,7 @@ export type Database = {
           status: string
           subscribed_to_newsletter: boolean
         }
+        ComputedFields: never
         Insert: {
           confirmation_token?: string | null
           confirmed_at?: string | null
@@ -326,6 +334,7 @@ export type Database = {
           resend_message_id: string
           scheduled_at: string
         }
+        ComputedFields: never
         Insert: {
           cancelled?: boolean
           created_at?: string
@@ -355,6 +364,7 @@ export type Database = {
           id: string
           ip_address: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           details?: Json | null
@@ -391,6 +401,7 @@ export type Database = {
           return_assumption: number
           total_subsidies: number
         }
+        ComputedFields: never
         Insert: {
           birth_year: number
           calculated_capital: number
@@ -435,6 +446,7 @@ export type Database = {
           metadata: Json | null
           reason: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           email: string
@@ -458,6 +470,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
